@@ -220,30 +220,6 @@ body{font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC","Heiti TC",sy
   <p class="sec-sub">MTG 沒有安裝 pstack。參考的是 Matt Pocock 的 grill-me（需求拷問），其餘是自己建的；<br>拿 pstack 的架構來對照，看我們每一段用什麼做。</p>
 </section>
 
-<section class="slide" data-steps="3">
-  <div class="crumb">二 · MTG 的流程 · 核心</div>
-  <h2 class="title">要快又不掉品質，就要讓 AI 自己驗</h2>
-  <svg width="0" height="0" style="position:absolute"><defs><marker id="ah-loop" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b2433"/></marker></defs></svg>
-  <div class="abs" data-in="1" data-fx="rise" style="left:0;top:0;width:1920px;height:880px;pointer-events:none">
-    <div style="position:absolute;left:320px;top:236px;width:400px;text-align:center;font-size:46px;font-weight:900">低信任</div>
-    <div style="position:absolute;left:320px;top:298px;width:400px;text-align:center;font-size:26px;font-weight:700;color:var(--block)">多數團隊卡在這</div>
-    <svg style="position:absolute;left:0;top:0;overflow:visible" width="1920" height="880" viewBox="0 0 1920 880"><path d="M403.0,410.3 A190,190 0 0 1 637.0,410.3" fill="none" stroke="#1b2433" stroke-width="4" marker-end="url(#ah-loop)"/><path d="M708.2,533.6 A190,190 0 0 1 591.2,736.2" fill="none" stroke="#1b2433" stroke-width="4" marker-end="url(#ah-loop)"/><path d="M448.8,736.2 A190,190 0 0 1 331.8,533.6" fill="none" stroke="#1b2433" stroke-width="4" marker-end="url(#ah-loop)"/></svg>
-    <div style="position:absolute;width:260px;text-align:center;font-size:32px;font-weight:800;line-height:1.35;left:180px;top:425px">AI 寫出<br><span style="color:var(--block)">粗糙</span>的程式</div>
-    <div style="position:absolute;width:260px;text-align:center;font-size:32px;font-weight:800;line-height:1.35;left:600px;top:425px"><span style="color:var(--human)">人</span><br>逐一檢查</div>
-    <div style="position:absolute;width:260px;text-align:center;font-size:32px;font-weight:800;line-height:1.35;left:390px;top:764px">發現問題</div>
-  </div>
-  <div class="abs" data-in="2" data-fx="left" style="left:900px;top:500px;width:120px;text-align:center;font-size:96px;font-weight:900;line-height:1">→</div>
-  <div class="abs" data-in="2" data-fx="rise" style="left:0;top:0;width:1920px;height:880px;pointer-events:none">
-    <div style="position:absolute;left:1200px;top:236px;width:400px;text-align:center;font-size:46px;font-weight:900">高信任</div>
-    <div style="position:absolute;left:1200px;top:298px;width:400px;text-align:center;font-size:26px;font-weight:700;color:var(--grok)">要走到這裡</div>
-    <svg style="position:absolute;left:0;top:0;overflow:visible" width="1920" height="880" viewBox="0 0 1920 880"><path d="M1283.0,410.3 A190,190 0 0 1 1517.0,410.3" fill="none" stroke="#1b2433" stroke-width="4" marker-end="url(#ah-loop)"/><path d="M1588.2,533.6 A190,190 0 0 1 1471.2,736.2" fill="none" stroke="#1b2433" stroke-width="4" marker-end="url(#ah-loop)"/><path d="M1328.8,736.2 A190,190 0 0 1 1211.8,533.6" fill="none" stroke="#1b2433" stroke-width="4" marker-end="url(#ah-loop)"/></svg>
-    <div style="position:absolute;width:260px;text-align:center;font-size:32px;font-weight:800;line-height:1.35;left:1060px;top:425px">AI 寫出<br><span style="color:var(--grok)">好</span>程式</div>
-    <div style="position:absolute;width:260px;text-align:center;font-size:32px;font-weight:800;line-height:1.35;left:1480px;top:425px"><span style="color:var(--ai)">AI</span><br>自己驗</div>
-    <div style="position:absolute;width:260px;text-align:center;font-size:32px;font-weight:800;line-height:1.35;left:1270px;top:764px">發現問題</div>
-  </div>
-  <div class="banner" data-in="3" data-fx="pop" style="left:128px;top:884px;width:1664px;font-size:32px">我們的做法：機器先看、Grok 再看，人只看關鍵</div>
-  <div class="note">概念參考自外部演講，依我們的做法重畫。</div>
-</section>
 
 <!-- 9 架構總覽 -->
 <section class="slide" data-steps="3">
@@ -397,26 +373,6 @@ body{font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC","Heiti TC",sy
 </section>
 
 
-<!-- 14 任務類型：Matt 與 pstack -->
-<section class="slide" data-steps="3">
-  <div class="crumb">二 · MTG 的流程 · 兩套用在哪</div>
-  <h2 class="title">想法還模糊用需求拷問，改既有系統用 pstack 的做法</h2>
-  <div class="card" data-in="1" data-fx="left" style="left:128px;top:270px;width:800px;height:520px;border-top:10px solid var(--human)">
-    <h3>需求拷問（Matt Pocock 的 grill-me）：人守頭尾</h3>
-    <p><b style="color:var(--ink)">適合</b>　從 0 到 1、想法還模糊。要什麼只有人知道，AI 跑再多測試也猜不到。</p>
-    <p style="margin-top:16px"><b style="color:var(--ink)">做法</b>　先讓 AI 反過來拷問人，寫成規格、拆好任務才動工；做完由人看證據再合併。</p>
-    <p style="margin-top:16px"><b style="color:var(--ink)">MTG 用在</b>　新款移植開工、演出像不像原廠的裁定、賓果共用化要選哪個方案。</p>
-  </div>
-  <div class="card" data-in="2" data-fx="right" style="left:992px;top:270px;width:800px;height:520px;border-top:10px solid var(--ai)">
-    <h3>pstack：把人往後移</h3>
-    <p><b style="color:var(--ink)">適合</b>　改既有系統：修 bug、重構、改效能。重點是不能把舊的改壞。</p>
-    <p style="margin-top:16px"><b style="color:var(--ink)">做法</b>　AI 自己查清楚就不問人；挖歷史、看影響範圍、多重驗收，驗過就放手合併。</p>
-    <p style="margin-top:16px"><b style="color:var(--ink)">MTG 用在</b>　已上線款修正、共用層改動、下載優化、上線後監測到的問題。</p>
-  </div>
-  <div class="banner" data-in="3" data-fx="pop" style="left:128px;top:830px;width:1664px;font-size:31px">兩套互補：方向不確定時先把要什麼想清楚，目標明確後交給驗證流程落地</div>
-  <div class="note">「兩套互補」是 Lauren 自己的說法（影片轉述）。需求拷問用單一模型就能跑、花費低；pstack 的多模型驗收花費高得多。</div>
-</section>
-
 <!-- 15 章節 -->
 <section class="slide dark" data-steps="0">
   <div class="sec-no">第 3 章</div>
@@ -428,41 +384,27 @@ body{font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC","Heiti TC",sy
 <section class="slide" data-steps="3">
   <div class="crumb">三 · LOOP 成形之後 · 現在在哪</div>
   <h2 class="title">MTG 走到第三階：AI 自己接單</h2>
-  <div class="sub">上排是 pstack 的四階，下排是 MTG 現況。10-25 到 11-25 這一個月，Agent 開了 303 張 PR、已合併 288 張</div>
-  <div class="abs" style="left:128px;top:262px;font-size:22px;font-weight:800;color:var(--muted)">pstack 的定義</div>
-  <div class="card" style="left:128px;top:298px;width:392px;height:170px;border-top:10px solid var(--old);padding:20px 26px">
-    <h3 style="font-size:28px">① 全程緊盯</h3>
-    <p style="font-size:22px;margin-top:8px">人幫 AI 測、把結果轉述給它</p>
-  </div>
-  <div class="card" style="left:552px;top:298px;width:392px;height:170px;border-top:10px solid var(--ai);padding:20px 26px">
-    <h3 style="font-size:28px">② AI 自己驗</h3>
-    <p style="font-size:22px;margin-top:8px">交件自己附證據，人改成看證據判斷</p>
-  </div>
-  <div class="card" style="left:976px;top:298px;width:392px;height:170px;border-top:10px solid var(--grok);padding:20px 26px">
-    <h3 style="font-size:28px">③ AI 自己接單</h3>
-    <p style="font-size:22px;margin-top:8px">回報進來，AI 自己重現、派工、修好</p>
-  </div>
-  <div class="card" style="left:1400px;top:298px;width:392px;height:170px;border-top:10px solid var(--hl);padding:20px 26px">
-    <h3 style="font-size:28px">④ AI 自動合併</h3>
-    <p style="font-size:22px;margin-top:8px">獨立驗收全過就合併，人隔天抽查</p>
-  </div>
-  <div class="abs" style="left:128px;top:488px;font-size:22px;font-weight:800;color:var(--muted)">MTG 現況</div>
-  <div class="card" style="left:128px;top:524px;width:392px;height:340px;padding:22px 26px;opacity:.6">
+  <div class="sub">四階各自做到哪。10-25 到 11-25 這一個月，Agent 開了 303 張 PR、已合併 288 張</div>
+  <div class="card" style="left:128px;top:300px;width:392px;height:480px;padding:22px 26px;opacity:.6">
+    <div style="font-size:22px;font-weight:800;color:var(--muted);border-bottom:6px solid var(--old);padding-bottom:10px;margin-bottom:16px">① 全程緊盯</div>
     <h3 style="font-size:28px;color:var(--muted)">已走過</h3>
     <p style="font-size:23px;margin-top:10px">早期款：人逐輪看圖、手動調整</p>
   </div>
-  <div class="card" data-in="1" data-fx="rise" style="left:552px;top:524px;width:392px;height:340px;padding:22px 26px">
+  <div class="card" data-in="1" data-fx="rise" style="left:552px;top:300px;width:392px;height:480px;padding:22px 26px">
+    <div style="font-size:22px;font-weight:800;color:var(--muted);border-bottom:6px solid var(--ai);padding-bottom:10px;margin-bottom:16px">② AI 自己驗</div>
     <h3 style="font-size:28px;color:var(--grok)">已成形</h3>
     <p style="font-size:23px;margin-top:10px">驗收工具判通過才算做完</p>
     <p style="font-size:23px;margin-top:12px">送品檢前 AI 自己先跑完檢查</p>
   </div>
-  <div class="card" data-in="2" data-fx="rise" style="left:976px;top:524px;width:392px;height:340px;padding:18px 22px;border:4px solid var(--hl);background:#fdf3d7">
+  <div class="card" data-in="2" data-fx="rise" style="left:976px;top:300px;width:392px;height:480px;padding:18px 22px;border:4px solid var(--hl);background:#fdf3d7">
+    <div style="font-size:22px;font-weight:800;color:var(--muted);border-bottom:6px solid var(--grok);padding-bottom:10px;margin-bottom:16px">③ AI 自己接單</div>
     <h3 style="font-size:28px;color:#a87700">現在在這一階</h3>
     <p style="font-size:22px;margin-top:10px">Grok 派工直接送進協調 AI</p>
     <p style="font-size:22px;margin-top:10px">上線後監測到問題，AI 重現、確認、修好再驗</p>
     <p style="font-size:22px;margin-top:10px">進單工具上線：回報自動去重、開成任務</p>
   </div>
-  <div class="card" data-in="3" data-fx="rise" style="left:1400px;top:524px;width:392px;height:340px;padding:22px 26px">
+  <div class="card" data-in="3" data-fx="rise" style="left:1400px;top:300px;width:392px;height:480px;padding:22px 26px">
+    <div style="font-size:22px;font-weight:800;color:var(--muted);border-bottom:6px solid var(--hl);padding-bottom:10px;margin-bottom:16px">④ AI 自動合併</div>
     <h3 style="font-size:28px;color:var(--muted)">做到一部分</h3>
     <p style="font-size:22px;margin-top:10px">已放手：發到測試與驗收環境、合併已上線款的主線（有預先授權的條件）</p>
     <p style="font-size:22px;margin-top:10px">不放手：上正式環境，一律由我核准</p>
@@ -519,9 +461,7 @@ body{font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC","Heiti TC",sy
   </div>
   <div class="card" data-in="2" data-fx="rise" style="left:694px;top:290px;width:532px;height:590px">
     <h3><span class="chip" style="background:var(--ink);font-size:24px;margin-right:12px">2</span>不同模型交叉審</h3>
-    <p style="margin-top:26px">寫程式的 AI 交件前，由另一家模型獨立審一輪；兩邊都點出的問題一定要修。</p>
-    <p style="margin-top:22px;font-weight:700;color:var(--ink)">工具已上線，實跑三輪修了 30 個問題。</p>
-    <p style="margin-top:22px;font-weight:700;color:var(--ai)">MTG 用 Cursor 和 Claude 互審。</p>
+    <p style="margin-top:26px;font-weight:700;color:var(--ink)">Cursor 和 Claude 互審已定為交件前必跑。</p>
     <p style="margin-top:22px"><b style="color:var(--ink)">下一步：</b>給審查的 AI 自己的身分，審完直接核准，不用人工轉發（下一頁）。</p>
   </div>
   <div class="card" data-in="3" data-fx="rise" style="left:1260px;top:290px;width:532px;height:590px">
@@ -587,6 +527,26 @@ body{font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC","Heiti TC",sy
     <div><b style="color:#f0d27f">往第四階</b>　每放手一步，都要有驗證與紀錄；最後才放正式環境</div>
   </div>
   <div class="abs" style="left:128px;bottom:110px;font-size:24px;color:#8a93a3">參考：影片〈pstack 深度拆解〉、《MTG 開發流程與成果》　·　Q &amp; A</div>
+</section>
+
+<!-- 附錄：任務類型：Matt 與 pstack -->
+<section class="slide" data-steps="3">
+  <div class="crumb">附錄 · 兩套用在哪</div>
+  <h2 class="title">想法還模糊用需求拷問，改既有系統用 pstack 的做法</h2>
+  <div class="card" data-in="1" data-fx="left" style="left:128px;top:270px;width:800px;height:520px;border-top:10px solid var(--human)">
+    <h3>需求拷問（Matt Pocock 的 grill-me）：人守頭尾</h3>
+    <p><b style="color:var(--ink)">適合</b>　從 0 到 1、想法還模糊。要什麼只有人知道，AI 跑再多測試也猜不到。</p>
+    <p style="margin-top:16px"><b style="color:var(--ink)">做法</b>　先讓 AI 反過來拷問人，寫成規格、拆好任務才動工；做完由人看證據再合併。</p>
+    <p style="margin-top:16px"><b style="color:var(--ink)">MTG 用在</b>　新款移植開工、演出像不像原廠的裁定、賓果共用化要選哪個方案。</p>
+  </div>
+  <div class="card" data-in="2" data-fx="right" style="left:992px;top:270px;width:800px;height:520px;border-top:10px solid var(--ai)">
+    <h3>pstack：把人往後移</h3>
+    <p><b style="color:var(--ink)">適合</b>　改既有系統：修 bug、重構、改效能。重點是不能把舊的改壞。</p>
+    <p style="margin-top:16px"><b style="color:var(--ink)">做法</b>　AI 自己查清楚就不問人；挖歷史、看影響範圍、多重驗收，驗過就放手合併。</p>
+    <p style="margin-top:16px"><b style="color:var(--ink)">MTG 用在</b>　已上線款修正、共用層改動、下載優化、上線後監測到的問題。</p>
+  </div>
+  <div class="banner" data-in="3" data-fx="pop" style="left:128px;top:830px;width:1664px;font-size:31px">兩套互補：方向不確定時先把要什麼想清楚，目標明確後交給驗證流程落地</div>
+  <div class="note">「兩套互補」是 Lauren 自己的說法（影片轉述）。需求拷問用單一模型就能跑、花費低；pstack 的多模型驗收花費高得多。</div>
 </section>
 
 <!-- 附錄：派工腳本怎麼做 -->
