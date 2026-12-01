@@ -270,7 +270,7 @@ body{font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC","Heiti TC",sy
       <tr style="background:var(--card)"><td style="padding:9px 18px;font-weight:800">補強環境</td><td style="padding:9px 18px">錯誤變成系統擋得住的規則</td><td style="padding:9px 18px">當輪寫通則、加檢查與 CI 閘門、每週流程檢視</td></tr>
       <tr><td style="padding:9px 18px;font-weight:800">平行派工</td><td style="padding:9px 18px">總管 AI 拆工作給工人 AI</td><td style="padding:9px 18px">協調 AI 拆給各款的 AI</td></tr>
       <tr data-in="2" style="background:#fdf3d7"><td style="padding:9px 18px;font-weight:800">不同模型交叉審</td><td style="padding:9px 18px">不同家的模型互相挑錯</td><td style="padding:9px 18px;font-weight:700">已定為交件前必跑：第一次實跑三輪修了 30 個問題</td></tr>
-      <tr data-in="2" style="background:#fdf3d7"><td style="padding:9px 18px;font-weight:800">自動進單</td><td style="padding:9px 18px">回報自動變成任務單</td><td style="padding:9px 18px;font-weight:700">錯誤監測每天自動巡、自動開任務；派工還要人巡</td></tr>
+      <tr data-in="2" style="background:#fdf3d7"><td style="padding:9px 18px;font-weight:800">自動進單</td><td style="padding:9px 18px">回報自動變成任務單</td><td style="padding:9px 18px;font-weight:700">錯誤監測每天自動巡、自動開任務、派給負責的 AI</td></tr>
     </table>
   </div>
   <div class="note">黃底是 11-24 剛補上的兩項，交叉審已定為必跑。pstack 還有「多家模型各自設計再融合」，MTG 沒有做，也沒有打算做。</div>
@@ -401,7 +401,7 @@ body{font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC","Heiti TC",sy
     <h3 style="font-size:28px;color:#a87700">現在在這一階</h3>
     <p style="font-size:22px;margin-top:10px">Grok 派工直接送進協調 AI</p>
     <p style="font-size:22px;margin-top:10px">上線後監測到問題，AI 重現、確認、修好再驗</p>
-    <p style="font-size:22px;margin-top:10px">進單工具上線：回報自動去重、開成任務</p>
+    <p style="font-size:22px;margin-top:10px">回報自動去重、開成任務、派給負責的 AI</p>
   </div>
   <div class="card" data-in="3" data-fx="rise" style="left:1400px;top:300px;width:392px;height:480px;padding:22px 26px">
     <div style="font-size:22px;font-weight:800;color:var(--muted);border-bottom:6px solid var(--hl);padding-bottom:10px;margin-bottom:16px">④ AI 自動合併</div>
@@ -409,7 +409,7 @@ body{font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC","Heiti TC",sy
     <p style="font-size:22px;margin-top:10px">已放手：發到測試與驗收環境、合併已上線款的主線（有預先授權的條件）</p>
     <p style="font-size:22px;margin-top:10px">不放手：上正式環境，一律由我核准</p>
   </div>
-  <div class="note">進單工具 2026-11-24 上線；11-25 錯誤監測第一次自動巡檢，開了 20 張待分類任務。派給哪個 AI 目前還要協調 AI 定時去巡。</div>
+  <div class="note">進單工具 2026-11-24 上線；11-25 錯誤監測第一次自動巡檢，開了 20 張待分類任務；同一天接上自動派工，11-30 排程自己派出 3 張。</div>
 </section><!-- Sentry 實例 -->
 <section class="slide" data-steps="5">
   <div class="crumb">三 · LOOP 成形之後 · 第三階實例</div>
@@ -454,9 +454,10 @@ body{font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC","Heiti TC",sy
   <h2 class="title">下一步：擴大 AI 接單的應用；上正式環境仍由人核准</h2>
   <div class="card" data-in="1" data-fx="rise" style="left:128px;top:290px;width:532px;height:590px">
     <h3><span class="chip" style="background:var(--ink);font-size:24px;margin-right:12px">1</span>擴大 AI 接單</h3>
-    <p style="margin-top:26px"><b style="color:var(--ink)">先做深：</b>錯誤監測已自動開任務（第一次 20 張）。接著派工自動化：例行修正直接派給 AI，不用先給我看。</p>
-    <p style="margin-top:22px">AI 修正後自己驗收，都在分支上做；合併與上線由我核准。</p>
-    <p style="margin-top:22px"><b style="color:var(--ink)">再做廣：</b>品檢退件、每晚自測的失敗項，照同一套接進來。</p>
+    <p style="margin-top:26px"><b style="color:var(--ink)">已經在跑：</b>錯誤監測每天自動巡、開任務、派給負責的 AI，不用先給我看。</p>
+    <p style="margin-top:22px">AI 在分支上修好、自己驗收、開 PR；合併與上線由我核准。</p>
+    <p style="margin-top:22px"><b style="color:var(--ink)">現在在量：</b>這條線夠不夠穩（標準見頁尾）。</p>
+    <p style="margin-top:22px"><b style="color:var(--ink)">達標後做廣：</b>品檢退件、每晚自測的失敗項，照同一套接進來。</p>
     <p style="margin-top:22px;font-weight:700;color:var(--ai)">問題分三級處理，高的才問我；人每週抽看。</p>
   </div>
   <div class="card" data-in="2" data-fx="rise" style="left:694px;top:290px;width:532px;height:590px">
@@ -472,7 +473,7 @@ body{font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC","Heiti TC",sy
     <p style="margin-top:12px">① 電腦記憶體：GitHub 鎖公司 IP，不能放雲端跑；公司電腦 16 到 32G，AI 多條同時跑不夠。方案：加大大家的記憶體，或設一台內網專用主機。</p>
     <p style="margin-top:12px">② 多家模型的 token 用量。</p>
   </div>
-  <div class="note">做深的達標標準：連續兩週，八成的單不用人推、修錯每週 1 次以下、2 個工作天內驗完；達標才開始做廣。</div>
+  <div class="note">夠穩的標準：連續兩週，八成的單不用人推、修錯每週 1 次以下、2 個工作天內驗完；達標才開始做廣。自動派工 2026-11-25 上線。</div>
 </section>
 
 <!-- AI PR -->
